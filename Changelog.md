@@ -1,1 +1,3 @@
+[< Back to home page](https://github.com/kawan-kawan/arithmaster/wiki)
+
 Since no version ever came out, it's quite empty in here...
