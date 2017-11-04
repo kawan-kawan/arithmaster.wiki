@@ -2,3 +2,4 @@
 Welcome to the Arithmaster wiki! Here you will find all the resources that may be helpful for you to understand the project.
 
 ## Map of this wiki
+* [Changelog](https://github.com/kawan-kawan/arithmaster/wiki/Changelog)
