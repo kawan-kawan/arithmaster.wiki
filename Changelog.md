@@ -1,3 +1,1 @@
-# Changelog
-
 Since no version ever came out, it's quite empty in here...
