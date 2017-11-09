@@ -17,4 +17,5 @@ Daria Kovtun
 ### Localization
 **Russian**: Nikita Karamov & Daria Kovtun  
 **English**: Nikita Karamov  
-**German**: Nikita Karamov
+**German**: Nikita Karamov  
+**Esperanto:** Daria Kovtun
