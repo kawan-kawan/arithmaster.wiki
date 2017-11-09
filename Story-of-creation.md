@@ -1,0 +1,1 @@
+This section describes the process behind this project, from an idea to a ready-to-use application.
