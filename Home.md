@@ -2,6 +2,9 @@ Welcome to the Arithmaster wiki! Here you will find all the resources that may b
 
 ## Map of this wiki
 * [Changelog](https://github.com/kawan-kawan/arithmaster/wiki/Changelog)
-* [Story of creation](https://github.com/kawan-kawan/arithmaster/wiki/Story-of-creation)
-  * [Original Idea](https://github.com/kawan-kawan/arithmaster/wiki/Story-of-creation#original-idea)
-  * [Team Creation](https://github.com/kawan-kawan/arithmaster/wiki/Story-of-creation#team-creation)
+* [Our Story](https://github.com/kawan-kawan/arithmaster/wiki/Our-Story)
+  * [Original Idea](https://github.com/kawan-kawan/arithmaster/wiki/Our-Story#original-idea)
+  * [Team Creation](https://github.com/kawan-kawan/arithmaster/wiki/Our-Story#team-creation)
+  * [Improved Idea](https://github.com/kawan-kawan/arithmaster/wiki/Our-Story#improved-idea)
+  * [Platform Choice](https://github.com/kawan-kawan/arithmaster/wiki/Our-Story#platform-choice)
+* [Credits](https://github.com/kawan-kawan/arithmaster/wiki/Credits)
