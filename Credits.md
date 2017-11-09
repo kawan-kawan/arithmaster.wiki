@@ -1,7 +1,7 @@
 ### Idea
-Nikita Karamov  
-Almaz Khamedzhanov  
-Daria Kovtun
+Nikita Karamov ([@NickKaramoff][nick])  
+Almaz Khamedzhanov ([@AlmazKh][almaz])  
+Daria Kovtun ([@KovtunDaria][dasha])
 
 ### Code
 Nikita Karamov  
@@ -19,3 +19,7 @@ Daria Kovtun
 **English**: Nikita Karamov  
 **German**: Nikita Karamov  
 **Esperanto:** Daria Kovtun
+
+[nick]: https://github.com/NickKaramoff
+[dasha]: https://github.com/KovtunDaria
+[almaz]: https://github.com/AlmazKh
