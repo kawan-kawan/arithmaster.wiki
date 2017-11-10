@@ -1,3 +1,5 @@
+[< Back to home page](https://github.com/kawan-kawan/arithmaster/wiki)
+
 ### Idea
 Nikita Karamov ([@NickKaramoff][nick])  
 Almaz Khamedzhanov ([@AlmazKh][almaz])  
