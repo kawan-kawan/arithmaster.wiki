@@ -1,3 +1,5 @@
+[< Back to home page](https://github.com/kawan-kawan/arithmaster/wiki)
+
 This page describes the process behind this project, from an idea to a ready-to-use application.
 
 ### Original Idea
