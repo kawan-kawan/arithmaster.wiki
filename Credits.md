@@ -20,7 +20,7 @@ Daria Kovtun
 **Russian**: Nikita Karamov & Daria Kovtun  
 **English**: Nikita Karamov  
 **German**: Nikita Karamov  
-**Esperanto:** Daria Kovtun
+**Esperanto:** Daria Kovtun  
 
 [nick]: https://github.com/NickKaramoff
 [dasha]: https://github.com/KovtunDaria
